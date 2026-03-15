@@ -1,0 +1,24 @@
+<nav [innerHTML]="text | myPipe"></nav>
+{{ rating }}
+<div id="mainfunc" [innerHTML]="rating | ratingpipe"></div>
+<div [innerHTML]="1000 | skidka: 50"></div>
+<div [innerHTML]="1000 | skidka: 0"></div>
+<div [innerHTML]="5|starspop:5:`yellow`"></div>
+<div [innerHTML]="`privetniggerpop`|slicer:3:true"></div>
+<div [innerHTML]="`123456789101`|maskforcard:4:`*`:`mid`"></div>
+<div [innerHTML]="[`efsdwasdasd`,`abcd`,`sdadwaa`,`strsfa`]|searchblank:`str`:true"></div>
+<div style="font-family: Arial, sans-serif; max-width: 600px; margin: 20px auto; padding: 20px; border: 1px solid #ccc; border-radius: 8px;">
+  
+<!-- 30 секунд назад -->
+<span [innerHTML]="'2026-03-15T14:29:30' | timelatest"></span><br>
+
+<!-- 5 минут назад -->
+<span [innerHTML]="'2026-03-15T14:25:00' | timelatest"></span><br>
+
+<!-- 1 час назад -->
+<span [innerHTML]="'2026-03-15T13:30:00' | timelatest"></span><br>
+
+<!-- 1 день назад -->
+<span [innerHTML]="'2026-03-14T14:30:00' | timelatest"></span><br>
+
+</div>
